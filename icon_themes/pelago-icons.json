@@ -1,0 +1,67 @@
+{
+  "$schema": "https://zed.dev/schema/icon_themes/v0.3.0.json",
+  "name": "Pelago Icons",
+  "author": "pelagolang",
+  "themes": [
+    {
+      "name": "Pelago Icons (Light)",
+      "appearance": "light",
+      "directory_icons": {
+        "collapsed": "./icons/light/folder.svg",
+        "expanded": "./icons/light/folder-open.svg"
+      },
+      "chevron_icons": {
+        "collapsed": "./icons/light/chevron-right.svg",
+        "expanded": "./icons/light/chevron-down.svg"
+      },
+      "file_stems": {
+        "pelago.yaml": "pelago-yaml",
+        "pelago.yml": "pelago-yaml"
+      },
+      "file_suffixes": {
+        "pel": "pel"
+      },
+      "file_icons": {
+        "default": {
+          "path": "./icons/light/file.svg"
+        },
+        "pel": {
+          "path": "./icons/light/pel.svg"
+        },
+        "pelago-yaml": {
+          "path": "./icons/light/pelago-yaml.svg"
+        }
+      }
+    },
+    {
+      "name": "Pelago Icons (Dark)",
+      "appearance": "dark",
+      "directory_icons": {
+        "collapsed": "./icons/dark/folder.svg",
+        "expanded": "./icons/dark/folder-open.svg"
+      },
+      "chevron_icons": {
+        "collapsed": "./icons/dark/chevron-right.svg",
+        "expanded": "./icons/dark/chevron-down.svg"
+      },
+      "file_stems": {
+        "pelago.yaml": "pelago-yaml",
+        "pelago.yml": "pelago-yaml"
+      },
+      "file_suffixes": {
+        "pel": "pel"
+      },
+      "file_icons": {
+        "default": {
+          "path": "./icons/dark/file.svg"
+        },
+        "pel": {
+          "path": "./icons/dark/pel.svg"
+        },
+        "pelago-yaml": {
+          "path": "./icons/dark/pelago-yaml.svg"
+        }
+      }
+    }
+  ]
+}

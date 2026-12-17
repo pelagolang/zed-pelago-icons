@@ -1,0 +1,21 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every icon path in the theme exists
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          d = json.load(open("icon_themes/pelago-icons.json"))
+          bad = []
+          def walk(x):
+              if isinstance(x, dict):
+                  for v in x.values(): walk(v)
+              elif isinstance(x, str) and x.startswith("./icons/") and not os.path.isfile(x):
+                  bad.append(x)
+          walk(d["themes"])
+          print("missing:", bad); sys.exit(1 if bad else 0)
+          PY
