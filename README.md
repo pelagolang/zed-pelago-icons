@@ -11,7 +11,8 @@ There is a light and a dark variant (teal on light themes, lagoon on dark ones).
 
 ## Install
 
-In Zed, open the command palette, run `zed: extensions`, search for **Pelago Icons**, and install it. Then run `icon theme selector: toggle` and pick **Pelago Icons (Light)** or **(Dark)**.
+The theme is not in the Zed extension registry yet, so install it as a dev extension: clone this repository, open the command palette in Zed, run
+`zed: install dev extension` and choose the folder. Then run `icon theme selector: toggle` and pick **Pelago Icons (Light)** or **(Dark)**.
 
 ## Things to know
 
