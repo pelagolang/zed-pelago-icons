@@ -6,6 +6,7 @@ A Zed icon theme with file icons for the [Pelago](https://github.com/pelagolang/
 |---|---|
 | `*.pel` | the Pelago `P` on a teal page |
 | `pelago.yaml`, `pelago.yml` | the Pelago wave on a teal page |
+| `pelbind.yaml`, `pelbind.yml` | a `#` and the island dot on a navy page (C header bindings config) |
 
 There is a light and a dark variant (teal on light themes, lagoon on dark ones). The artwork comes from the Pelago brand kit.
 
