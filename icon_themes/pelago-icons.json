@@ -16,7 +16,9 @@
       },
       "file_stems": {
         "pelago.yaml": "pelago-yaml",
-        "pelago.yml": "pelago-yaml"
+        "pelago.yml": "pelago-yaml",
+        "pelbind.yaml": "pelbind-yaml",
+        "pelbind.yml": "pelbind-yaml"
       },
       "file_suffixes": {
         "pel": "pel"
@@ -30,6 +32,9 @@
         },
         "pelago-yaml": {
           "path": "./icons/light/pelago-yaml.svg"
+        },
+        "pelbind-yaml": {
+          "path": "./icons/light/pelbind-yaml.svg"
         }
       }
     },
@@ -46,7 +51,9 @@
       },
       "file_stems": {
         "pelago.yaml": "pelago-yaml",
-        "pelago.yml": "pelago-yaml"
+        "pelago.yml": "pelago-yaml",
+        "pelbind.yaml": "pelbind-yaml",
+        "pelbind.yml": "pelbind-yaml"
       },
       "file_suffixes": {
         "pel": "pel"
@@ -60,6 +67,9 @@
         },
         "pelago-yaml": {
           "path": "./icons/dark/pelago-yaml.svg"
+        },
+        "pelbind-yaml": {
+          "path": "./icons/dark/pelbind-yaml.svg"
         }
       }
     }

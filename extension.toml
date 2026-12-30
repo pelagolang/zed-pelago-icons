@@ -1,6 +1,6 @@
 id = "pelago-icons"
 name = "Pelago Icons"
-description = "File icons for Pelago: `.pel` source files and `pelago.yaml` manifests."
+description = "File icons for Pelago: `.pel` source files, `pelago.yaml` manifests and `pelbind.yaml` configs."
 version = "0.1.0"
 schema_version = 1
 authors = ["pelagolang"]
